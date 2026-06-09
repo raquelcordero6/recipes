@@ -1,7 +1,3 @@
-#Guacamole
-##Ingredients
-* avocado
-* lemon
-* salt
-##Instructions
-mezclar
+Guacamole
+Ingredients
+Instructions
